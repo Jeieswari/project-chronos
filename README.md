@@ -1,0 +1,1 @@
+Project Chronos is a futuristic project based on the concept of time travel. It aims to simulate travelling into the past and future. Users can select a specific year and explore how the world might have looked in the past or how it could look in the future. The project combines technology, science fiction, and simulation to create an interactive time-travel experience.
